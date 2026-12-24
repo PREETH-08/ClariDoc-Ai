@@ -1,0 +1,24 @@
+﻿# Build output
+target/
+ClariDoc.Ai/target/
+
+# Your local data (accounts, uploaded PDFs, database)
+data/
+uploads/
+*.db
+*.mv.db
+*.lock.db
+*.trace.db
+ClariDoc.Ai/data/
+ClariDoc.Ai/uploads/
+
+# Secrets
+.env
+.env.*
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

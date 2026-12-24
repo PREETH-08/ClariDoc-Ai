@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log in — ClariDoc AI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-[#F3C4E4] to-white flex items-center justify-center font-sans text-[#440E42]">
+  <div class="w-full max-w-md bg-white rounded-2xl shadow-lg border border-gray-200 p-8">
+    <h1 class="text-2xl font-bold mb-2">Log in to ClariDoc AI</h1>
+    <p class="text-gray-500 mb-6">Understand more. Do more.</p>
+
+    <form id="login-form" class="flex flex-col gap-4">
+      <label class="flex flex-col gap-1">
+        <span class="font-semibold">Email address</span>
+        <input id="email" type="email" required class="rounded-md border border-gray-300 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-[#EF5190]">
+      </label>
+      <label class="flex flex-col gap-1">
+        <span class="font-semibold">Password</span>
+        <input id="password" type="password" required class="rounded-md border border-gray-300 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-[#EF5190]">
+      </label>
+      <p id="error" class="text-[#EF5190] text-sm hidden"></p>
+      <button type="submit" class="rounded-md bg-[#EF5190] text-white font-semibold py-3 hover:bg-[#E067B9]">Log in</button>
+    </form>
+
+    <p class="text-center text-gray-500 mt-6">New here? <a href="signup.html/code.html" class="text-[#EF5190] font-semibold">Create an account</a></p>
+  </div>
+
+  <script src="js/api.js"></script><script src="js/auth.js"></script>
+</body>
+</html>

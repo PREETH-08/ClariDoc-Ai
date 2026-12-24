@@ -1,0 +1,251 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — ClariDoc AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-plum': '#440E42',
+        'hot-pink': '#EF5190',
+        'orchid-pink': '#E067B9',
+        'light-pink': '#F3C4E4',
+        'vibrant-pink': '#E067B9',
+        'rose-pink': '#EF5190',
+        'soft-pink': '#F3C4E4',
+        'primary': '#440E42',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#F3C4E4',
+        'on-primary-container': '#440E42',
+        'secondary': '#821468',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFECF4',
+        'on-secondary-container': '#440E42',
+        'surface': '#FFFFFF',
+        'surface-tint': '#FFFBFF',
+        'surface-container': '#F9EEF3',
+        'surface-container-high': '#E5E7EB',
+        'on-surface': '#6B7280',
+        'on-surface-variant': '#4B5563',
+        'outline': '#81737C',
+        'outline-variant': '#E5E7EB',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#1B6B46',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="min-h-[884px] bg-surface-tint text-on-surface font-body antialiased" data-stitch-vh="min-h-[884px]===min-h-screen">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Compact Mobile Top Bar -->
+    <header class="w-full border-b border-outline-variant bg-surface px-gutter-md py-gutter-sm">
+      <div class="flex items-center justify-between">
+        <a href="../home-mobile.html/code.html" class="inline-flex items-center gap-gutter-sm">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-md bg-deep-plum text-on-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+          </span>
+          <span class="font-headline text-headline-sm text-deep-plum" data-design-text-token="headline-sm">ClariDoc AI</span>
+        </a>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" aria-label="Notifications" class="relative inline-flex h-9 w-9 items-center justify-center rounded-md text-deep-plum hover:bg-light-pink/50">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+            <span class="absolute top-1.5 right-1.5 h-2 w-2 rounded-full bg-hot-pink"></span>
+          </button>
+
+          <button type="button" aria-label="Account profile for Ananya" class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-light-pink text-deep-plum border border-orchid-pink/40">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">A</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="flex-1 bg-gradient-to-b from-light-pink/30 via-surface-tint to-surface-tint px-gutter-md pt-gutter-lg pb-24">
+      <div class="flex flex-col gap-gutter-lg">
+
+        <!-- Greeting -->
+        <header class="flex flex-col gap-gutter-xs">
+          <h1 id="user-name" class="font-display text-display-lg-mobile text-deep-plum" data-design-text-token="display-lg-mobile">
+            Good morning, Ananya
+          </h1>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+            What would you like to do with your documents today?
+          </p>
+        </header>
+
+        <!-- Full-Width Upload Bar -->
+        <section aria-label="Document upload" class="flex flex-col gap-gutter-xs">
+          <input id="m-doc-file-input" type="file" accept=".pdf,.jpg,.jpeg,.png" class="hidden">
+          <div id="m-upload-dropzone" role="button" tabindex="0" aria-label="Upload a document. Tap to choose a file or drag and drop." class="flex w-full cursor-pointer flex-col gap-gutter-sm rounded-xl border border-outline-variant bg-surface p-gutter-md shadow-[0_6px_20px_-4px_rgba(68,14,66,0.08)] transition-all duration-state-change hover:border-orchid-pink">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-light-pink/55 text-deep-plum">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">cloud_upload</span>
+              </span>
+              <span id="m-upload-placeholder" class="font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                Share your document here...
+              </span>
+            </div>
+
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex w-full items-center justify-center rounded-md bg-deep-plum px-gutter-md py-gutter-sm text-on-primary shadow-[0_2px_8px_rgba(68,14,66,0.16)]">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Upload Document</span>
+            </button>
+          </div>
+          <p class="text-center font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+            Supports PDF, JPG, and PNG
+          </p>
+          <p id="m-upload-status" role="status" aria-live="polite" hidden class="font-body text-body-sm text-deep-plum"></p>
+        </section>
+<!-- Quick-Action Chips -->
+        <section aria-label="Quick actions" class="flex flex-wrap items-center gap-gutter-xs">
+          <button type="button" class="inline-flex items-center gap-gutter-xs rounded-full border border-outline-variant bg-surface px-gutter-md py-gutter-xs text-deep-plum">
+            <span class="material-symbols-outlined text-[16px] text-hot-pink" aria-hidden="true">compare</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Compare Documents</span>
+          </button>
+
+          <button type="button" class="inline-flex items-center gap-gutter-xs rounded-full border border-outline-variant bg-surface px-gutter-md py-gutter-xs text-deep-plum">
+            <span class="material-symbols-outlined text-[16px] text-hot-pink" aria-hidden="true">swap_horiz</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">PDF Converter</span>
+          </button>
+
+          <button type="button" class="inline-flex items-center gap-gutter-xs rounded-full border border-outline-variant bg-surface px-gutter-md py-gutter-xs text-deep-plum">
+            <span class="material-symbols-outlined text-[16px] text-hot-pink" aria-hidden="true">call_merge</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Merge PDF</span>
+          </button>
+
+          <button type="button" class="inline-flex items-center gap-gutter-xs rounded-full border border-outline-variant bg-surface px-gutter-md py-gutter-xs text-deep-plum">
+            <span class="material-symbols-outlined text-[16px] text-hot-pink" aria-hidden="true">compress</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Compress PDF</span>
+          </button>
+
+          <button type="button" class="inline-flex items-center gap-gutter-xs rounded-full border border-outline-variant bg-surface px-gutter-md py-gutter-xs text-deep-plum">
+            <span class="material-symbols-outlined text-[16px] text-hot-pink" aria-hidden="true">image</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Image to PDF</span>
+          </button>
+
+          <button type="button" class="inline-flex items-center gap-gutter-xs rounded-full border border-outline-variant bg-surface px-gutter-md py-gutter-xs text-deep-plum">
+            <span class="material-symbols-outlined text-[16px] text-hot-pink" aria-hidden="true">text_snippet</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Extract Text</span>
+          </button>
+        </section>
+
+        <!-- Stacked Cards: Recent Documents & Upcoming Deadlines -->
+        <section class="grid grid-cols-1 gap-gutter-md">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col rounded-lg border border-outline-variant bg-surface p-gutter-md shadow-[0_4px_20px_-2px_rgba(68,14,66,0.06)]">
+            <header class="mb-gutter-sm flex items-center justify-between">
+              <h2 class="font-headline text-headline-sm text-deep-plum" data-design-text-token="headline-sm">Recent Documents</h2>
+              <a href="../my_documents_mobile/code.html" class="font-label text-label-sm text-deep-plum">View all</a>
+            </header><div class="cd-stack"><p class="cd-muted">Loading your documents…</p></div></article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col rounded-lg border border-outline-variant bg-surface p-gutter-md shadow-[0_4px_20px_-2px_rgba(68,14,66,0.06)]">
+            <header class="mb-gutter-sm flex items-center justify-between">
+              <h2 class="font-headline text-headline-sm text-deep-plum" data-design-text-token="headline-sm">Upcoming Deadlines</h2>
+              <a href="../deadlines_mobile/code.html" class="font-label text-label-sm text-deep-plum">Manage</a>
+            </header><div class="cd-stack"><p class="cd-muted">Loading your tasks…</p></div></article>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Bottom Tab Bar on Mobile -->
+    <nav aria-label="Mobile bottom navigation" class="fixed bottom-0 inset-x-0 z-30 border-t border-outline-variant bg-surface px-gutter-xs py-gutter-xs">
+      <div class="grid grid-cols-5 items-center gap-gutter-xs">
+        <a href="../clari_ai_mobile/code.html" class="flex flex-col items-center gap-gutter-xs rounded-md py-gutter-xs text-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat_bubble</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Clari AI</span>
+        </a>
+
+        <a href="../home-mobile.html/code.html" aria-current="page" class="flex flex-col items-center gap-gutter-xs rounded-md bg-light-pink/75 py-gutter-xs text-deep-plum">
+          <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL'1;" aria-hidden="true">home</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+        </a>
+
+        <a href="../my_documents_mobile/code.html" class="flex flex-col items-center gap-gutter-xs rounded-md py-gutter-xs text-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">folder</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Documents</span>
+        </a>
+
+        <a href="../deadlines_mobile/code.html" class="flex flex-col items-center gap-gutter-xs rounded-md py-gutter-xs text-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">event_available</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Tasks</span>
+        </a>
+
+        <a href="../pdf_tools_mobile/code.html" class="flex flex-col items-center gap-gutter-xs rounded-md py-gutter-xs text-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">more_horiz</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">More</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script src="../js/api.js"></script>
+<script src="../js/dashboard.js"></script>
+</body></html>

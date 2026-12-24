@@ -1,0 +1,260 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clari AI — ClariDoc AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-plum': '#440E42',
+        'hot-pink': '#EF5190',
+        'orchid-pink': '#E067B9',
+        'light-pink': '#F3C4E4',
+        'vibrant-pink': '#E067B9',
+        'rose-pink': '#EF5190',
+        'soft-pink': '#F3C4E4',
+        'primary': '#440E42',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#F3C4E4',
+        'on-primary-container': '#440E42',
+        'secondary': '#821468',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFECF4',
+        'on-secondary-container': '#440E42',
+        'surface': '#FFFFFF',
+        'surface-tint': '#FFF7FB',
+        'surface-container': '#F9EEF3',
+        'surface-container-high': '#E5E7EB',
+        'on-surface': '#6B7280',
+        'on-surface-variant': '#4B5563',
+        'outline': '#81737C',
+        'outline-variant': '#E5E7EB',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#1B6B46',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="min-h-[884px] bg-surface-tint text-on-surface font-body antialiased" data-stitch-vh="min-h-[884px]===min-h-screen">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Bar with Document Selector Below Title on Mobile -->
+    <header class="w-full border-b border-outline-variant bg-surface px-gutter-md py-gutter-md">
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <div>
+            <h1 class="font-headline text-headline-md text-deep-plum" data-design-text-token="headline-md">Clari AI</h1>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Ask anything about your documents.</p>
+          </div>
+          <button type="button" aria-label="Account profile for Ananya" class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-hot-pink text-deep-plum shadow-[0_2px_8px_rgba(68,14,66,0.14)]">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">A</span>
+          </button>
+        </div>
+
+        <!-- Document Selector Dropdown -->
+        <div class="relative flex items-center">
+          <label for="m-doc-selector" class="sr-only">Choose a document</label>
+          <span aria-hidden="true" class="pointer-events-none absolute left-3 text-hot-pink">
+            <span class="material-symbols-outlined text-[18px]">description</span>
+          </span>
+          <select id="m-doc-selector" class="w-full rounded-md border border-outline-variant bg-surface py-gutter-sm pl-9 pr-8 font-label text-label-sm text-deep-plum shadow-[0_2px_8px_rgba(68,14,66,0.04)] focus:border-deep-plum focus:outline-none focus:ring-2 focus:ring-deep-plum/20">
+            <option value>Choose a document</option>
+            <option value="scholarship" selected>Semester 6 Scholarship Form.pdf</option>
+            <option value="lease">Apartment Lease Agreement.pdf</option>
+            <option value="passport">Passport Renewal Receipt.png</option>
+          </select>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Chat Conversation -->
+    <main class="flex-1 px-gutter-md pt-gutter-md pb-48">
+      <div id="m-chat-thread" class="flex flex-col gap-gutter-md">
+
+        <!-- Welcome Message from Clari -->
+        <div class="flex items-start gap-gutter-sm">
+          <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-hot-pink text-deep-plum shadow-[0_2px_8px_rgba(68,14,66,0.14)]">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">auto_awesome</span>
+          </span>
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="rounded-lg border border-light-pink bg-light-pink/55 px-gutter-md py-gutter-sm text-deep-plum">
+              <p class="font-body text-body-md text-deep-plum text-pretty" data-design-text-token="body-md">
+                Hi Ananya, pick a document and ask me anything. I can explain it simply, list the eligibility, and tell you the deadlines.
+              </p>
+            </div>
+
+            <!-- Three Suggested-Question Chips -->
+            <div class="flex flex-wrap items-center gap-gutter-xs">
+              <button type="button" data-suggestion="Who can apply?" class="rounded-full border border-outline-variant bg-surface px-gutter-md py-gutter-xs font-label text-label-sm text-deep-plum">
+                <span data-design-text-token="label-sm">Who can apply?</span>
+              </button>
+              <button type="button" data-suggestion="What documents do I need?" class="rounded-full border border-outline-variant bg-surface px-gutter-md py-gutter-xs font-label text-label-sm text-deep-plum">
+                <span data-design-text-token="label-sm">What documents do I need?</span>
+              </button>
+              <button type="button" data-suggestion="When is the deadline?" class="rounded-full border border-outline-variant bg-surface px-gutter-md py-gutter-xs font-label text-label-sm text-deep-plum">
+                <span data-design-text-token="label-sm">When is the deadline?</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- User Question Bubble (Right) -->
+        <div class="flex justify-end">
+          <div class="max-w-xs rounded-lg bg-hot-pink px-gutter-md py-gutter-sm text-deep-plum shadow-[0_4px_14px_rgba(239,81,144,0.22)]">
+            <p class="font-body text-body-md text-deep-plum" data-design-text-token="body-md">
+              Who can apply for this scholarship?
+            </p>
+          </div>
+        </div>
+
+        <!-- Clari's Answer Card (Left) -->
+        <div class="flex items-start gap-gutter-sm">
+          <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-hot-pink text-deep-plum shadow-[0_2px_8px_rgba(68,14,66,0.14)]">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">auto_awesome</span>
+          </span>
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-sm rounded-lg border border-outline-variant bg-surface p-gutter-md shadow-[0_4px_20px_-2px_rgba(68,14,66,0.06)]">
+            <p class="font-body text-body-md text-deep-plum" data-design-text-token="body-md">
+              Based on your uploaded scholarship form, you are eligible if you meet all three criteria:
+            </p>
+            <ul class="list-disc pl-gutter-md flex flex-col gap-gutter-xs font-body text-body-sm text-on-surface-variant">
+              <li data-design-text-token="body-sm">Full-time undergraduate or diploma student (Semester 4 or higher).</li>
+              <li data-design-text-token="body-sm">Minimum 3.2 GPA (or 75% equivalent) in the prior year.</li>
+              <li data-design-text-token="body-sm">Annual household income under ₹6,00,000 with verification.</li>
+            </ul>
+            <div class="pt-gutter-xs flex items-center">
+              <span class="inline-flex items-center rounded-full bg-light-pink/70 px-gutter-md py-gutter-xs font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Page 1</span>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Fixed Input Area Above Bottom Tab Bar -->
+    <div class="fixed bottom-24 inset-x-0 z-20 border-t border-outline-variant bg-surface-tint px-gutter-md py-gutter-sm">
+      <form id="m-chat-form" class="flex items-center gap-gutter-xs rounded-lg border border-outline-variant bg-surface px-gutter-sm py-gutter-xs shadow-[0_4px_16px_-2px_rgba(68,14,66,0.06)] focus-within:border-deep-plum">
+        <label for="m-chat-input" class="sr-only">Ask a question about your document</label>
+        <input id="m-chat-input" type="text" placeholder="Ask a question about your document..." class="flex-1 border-0 bg-transparent px-gutter-xs py-gutter-xs font-body text-body-md text-deep-plum placeholder:text-on-surface focus:outline-none focus:ring-0">
+        <button type="submit" aria-label="Send message" class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-hot-pink text-deep-plum shadow-[0_2px_8px_rgba(239,81,144,0.28)]">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_upward</span>
+        </button>
+      </form>
+      <p class="mt-gutter-xs text-center font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+        Answers come from your uploaded document.
+      </p>
+    </div>
+
+    <!-- Bottom Tab Bar on Mobile -->
+    <nav aria-label="Mobile bottom navigation" class="fixed bottom-0 inset-x-0 z-30 rounded-t-xl bg-light-pink pb-gutter-lg shadow-[0_-4px_20px_rgba(68,14,66,0.06)]">
+      <div class="grid h-[72px] grid-cols-5 items-center px-gutter-sm">
+        <a href="../clari_ai_mobile/code.html" aria-current="page" class="flex h-full items-center justify-center">
+          <span class="flex h-14 w-16 flex-col items-center justify-center gap-gutter-xs rounded-lg bg-surface">
+            <span class="material-symbols-outlined text-[24px] text-hot-pink" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">chat_bubble</span>
+            <span class="font-label text-[11px] leading-tight font-medium tracking-tight text-deep-plum whitespace-nowrap">Clari AI</span>
+          </span>
+        </a>
+
+        <a href="../home-mobile.html/code.html" class="flex h-full items-center justify-center">
+          <span class="flex h-14 w-16 flex-col items-center justify-center gap-gutter-xs rounded-lg opacity-70">
+            <span class="material-symbols-outlined text-[24px] text-deep-plum" aria-hidden="true">home</span>
+            <span class="font-label text-[11px] leading-tight font-medium tracking-tight text-deep-plum whitespace-nowrap">Home</span>
+          </span>
+        </a>
+
+        <a href="../my_documents_mobile/code.html" class="flex h-full items-center justify-center">
+          <span class="flex h-14 w-16 flex-col items-center justify-center gap-gutter-xs rounded-lg opacity-70">
+            <span class="material-symbols-outlined text-[24px] text-deep-plum" aria-hidden="true">folder</span>
+            <span class="font-label text-[11px] leading-tight font-medium tracking-tight text-deep-plum whitespace-nowrap">My Documents</span>
+          </span>
+        </a>
+
+        <a href="../deadlines_mobile/code.html" class="flex h-full items-center justify-center">
+          <span class="flex h-14 w-16 flex-col items-center justify-center gap-gutter-xs rounded-lg opacity-70">
+            <span class="material-symbols-outlined text-[24px] text-deep-plum" aria-hidden="true">event_available</span>
+            <span class="font-label text-[11px] leading-tight font-medium tracking-tight text-deep-plum whitespace-nowrap">Tasks</span>
+          </span>
+        </a>
+
+        <a href="../pdf_tools_mobile/code.html" class="flex h-full items-center justify-center">
+          <span class="flex h-14 w-16 flex-col items-center justify-center gap-gutter-xs rounded-lg opacity-70">
+            <span class="material-symbols-outlined text-[24px] text-deep-plum" aria-hidden="true">more_horiz</span>
+            <span class="font-label text-[11px] leading-tight font-medium tracking-tight text-deep-plum whitespace-nowrap">More</span>
+          </span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  
+
+
+<script src="../js/api.js"></script>
+<script src="../js/clari-ai.js"></script>
+</body></html>

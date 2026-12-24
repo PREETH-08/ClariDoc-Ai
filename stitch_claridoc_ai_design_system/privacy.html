@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — ClariDoc AI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#fff7fb] text-[#440E42] font-sans">
+  <main class="max-w-3xl mx-auto px-6 py-12">
+    <a href="signup.html/code.html" class="text-[#EF5190] font-semibold">← Back to sign up</a>
+    <h1 class="text-3xl font-bold mt-6 mb-6">Privacy Policy</h1>
+    <p class="mb-4">This page explains what ClariDoc AI stores and how the app uses it. The app operator controls the server, database, and upload storage used for your deployment.</p>
+
+    <h2 class="text-xl font-bold mt-8 mb-3">Information stored by the app</h2>
+    <p class="mb-4">Your account stores your name, email address, optional phone number and interests, and a BCrypt password hash. The original password is not stored. Uploaded files are stored on the server. The app also stores extracted document text, document analysis, tasks, bookmarks, and chat messages in its database.</p>
+    <p class="mb-4">The default local setup uses an H2 database under the backend's <code>data</code> directory and an <code>uploads</code> directory for files. A deployment can configure different database and upload locations. Storage protection, backups, and retention depend on the operator's host configuration.</p>
+
+    <h2 class="text-xl font-bold mt-8 mb-3">AI processing</h2>
+    <p class="mb-4">When you upload a document, the app extracts its text and may send document text to the configured Groq AI service for analysis. Chat, translation, comparison, and form suggestions also send relevant document text to that service. Form suggestions can include your name, email, phone number, interests, and text from up to three of your other documents. These requests leave the app server and are handled under the AI provider's terms and privacy practices; the app operator cannot control provider-side processing or retention.</p>
+    <p class="mb-4">AI-generated results can be wrong. Review them before relying on them or submitting a form.</p>
+
+    <h2 class="text-xl font-bold mt-8 mb-3">Access and deletion</h2>
+    <p class="mb-4">The app requires an account token for protected features and scopes document access to the owning account. Deleting a document removes its database record and associated tasks and chat messages, and requests removal of its stored file. File removal is best effort. General chat history and account records do not currently have an in-app deletion control. Ask the service operator about account or other data deletion for your deployment.</p>
+    <p class="mb-4">The browser stores the account token in session storage so the frontend can send authenticated requests. Scripts running in the same page can access session storage. Sign out when using a shared device.</p>
+
+    <h2 class="text-xl font-bold mt-8 mb-3">Third-party page resources</h2>
+    <p class="mb-4">The frontend loads Tailwind CSS and Google Fonts from their respective external services. Those services may receive standard browser connection information when the pages load.</p>
+
+    <h2 class="text-xl font-bold mt-8 mb-3">Changes</h2>
+    <p class="mb-4">This policy may be updated as the app or its deployment changes. Check this page for the current description of the app's data handling.</p>
+  </main>
+</body>
+</html>

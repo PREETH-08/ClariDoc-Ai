@@ -1,0 +1,285 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDF Tools — ClariDoc AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-plum': '#440E42',
+        'hot-pink': '#EF5190',
+        'orchid-pink': '#E067B9',
+        'light-pink': '#F3C4E4',
+        'vibrant-pink': '#E067B9',
+        'rose-pink': '#EF5190',
+        'soft-pink': '#F3C4E4',
+        'primary': '#440E42',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#F3C4E4',
+        'on-primary-container': '#440E42',
+        'secondary': '#821468',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFECF4',
+        'on-secondary-container': '#440E42',
+        'surface': '#FFFFFF',
+        'surface-tint': '#FFF7FB',
+        'surface-container': '#F9EEF3',
+        'surface-container-high': '#E5E7EB',
+        'on-surface': '#6B7280',
+        'on-surface-variant': '#4B5563',
+        'outline': '#81737C',
+        'outline-variant': '#E5E7EB',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#1B6B46',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="min-h-[884px] bg-surface-tint text-on-surface font-body antialiased" data-stitch-vh="min-h-[884px]===min-h-screen">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Mobile Header -->
+    <header class="w-full border-b border-outline-variant bg-surface px-gutter-md py-gutter-md">
+      <div>
+        <h1 class="font-headline text-headline-md text-deep-plum" data-design-text-token="headline-md">PDF Tools</h1>
+        <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Merge, split, compress, and convert your files.</p>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-gutter-md pt-gutter-md pb-32 flex flex-col gap-gutter-md">
+
+      <!-- Horizontal Scroll Row of Tool Cards on Mobile -->
+      <section aria-label="PDF tools" class="flex items-stretch gap-gutter-sm overflow-x-auto pb-gutter-xs">
+
+        <button type="button" aria-pressed="true" class="flex w-56 shrink-0 flex-col items-start gap-gutter-sm rounded-lg border-2 border-hot-pink bg-surface p-gutter-md text-left shadow-[0_6px_20px_rgba(239,81,144,0.16)]">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-md bg-light-pink/70 text-hot-pink">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">call_merge</span>
+          </span>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-title text-title-md text-deep-plum" data-design-text-token="title-md">Merge PDFs</span>
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Combine two or more PDFs into one.</span>
+          </div>
+        </button>
+
+        <button type="button" aria-pressed="false" class="flex w-56 shrink-0 flex-col items-start gap-gutter-sm rounded-lg border border-outline-variant bg-surface p-gutter-md text-left shadow-[0_2px_10px_rgba(68,14,66,0.04)]">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-md bg-light-pink/70 text-hot-pink">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">call_split</span>
+          </span>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-title text-title-md text-deep-plum" data-design-text-token="title-md">Split PDF</span>
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Keep only the pages you need.</span>
+          </div>
+        </button>
+
+        <button type="button" aria-pressed="false" class="flex w-56 shrink-0 flex-col items-start gap-gutter-sm rounded-lg border border-outline-variant bg-surface p-gutter-md text-left shadow-[0_2px_10px_rgba(68,14,66,0.04)]">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-md bg-light-pink/70 text-hot-pink">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">compress</span>
+          </span>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-title text-title-md text-deep-plum" data-design-text-token="title-md">Compress PDF</span>
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Make a file smaller for upload.</span>
+          </div>
+        </button>
+
+        <button type="button" aria-pressed="false" class="flex w-56 shrink-0 flex-col items-start gap-gutter-sm rounded-lg border border-outline-variant bg-surface p-gutter-md text-left shadow-[0_2px_10px_rgba(68,14,66,0.04)]">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-md bg-light-pink/70 text-hot-pink">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">image</span>
+          </span>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-title text-title-md text-deep-plum" data-design-text-token="title-md">Image to PDF</span>
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Turn JPG or PNG files into one PDF.</span>
+          </div>
+        </button>
+
+        <button type="button" aria-pressed="false" class="flex w-56 shrink-0 flex-col items-start gap-gutter-sm rounded-lg border border-outline-variant bg-surface p-gutter-md text-left shadow-[0_2px_10px_rgba(68,14,66,0.04)]">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-md bg-light-pink/70 text-hot-pink">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">compare</span>
+          </span>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-title text-title-md text-deep-plum" data-design-text-token="title-md">Compare Documents</span>
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">See what changed between two files.</span>
+          </div>
+        </button>
+
+        <button type="button" aria-pressed="false" class="flex w-56 shrink-0 flex-col items-start gap-gutter-sm rounded-lg border border-outline-variant bg-surface p-gutter-md text-left shadow-[0_2px_10px_rgba(68,14,66,0.04)]">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-md bg-light-pink/70 text-hot-pink">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">text_snippet</span>
+          </span>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-title text-title-md text-deep-plum" data-design-text-token="title-md">Extract Text</span>
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Copy the text from a file.</span>
+          </div>
+        </button>
+
+      </section>
+
+      <!-- Merge Panel -->
+      <section aria-label="Merge PDF files" class="rounded-lg border border-outline-variant bg-surface p-gutter-md shadow-[0_4px_20px_-2px_rgba(68,14,66,0.06)] flex flex-col gap-gutter-md">
+        <div class="flex flex-col items-center justify-center gap-gutter-xs rounded-lg border-2 border-dashed border-outline-variant bg-surface-tint px-gutter-md py-gutter-lg text-center">
+          <span class="inline-flex h-11 w-11 items-center justify-center rounded-full bg-light-pink/70 text-hot-pink">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">cloud_upload</span>
+          </span>
+          <p class="font-title text-title-md text-deep-plum" data-design-text-token="title-md">Drop PDF files here or click to choose</p>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Supports PDF only</p>
+        </div>
+
+        <ul class="flex flex-col divide-y divide-outline-variant rounded-md border border-outline-variant bg-surface">
+          <li class="flex items-center justify-between gap-gutter-sm px-gutter-sm py-gutter-sm">
+            <div class="flex items-center gap-gutter-xs min-w-0">
+              <span class="material-symbols-outlined text-[18px] text-on-surface" aria-hidden="true">drag_indicator</span>
+              <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-sm bg-error/10 text-error">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">picture_as_pdf</span>
+              </span>
+              <div class="min-w-0">
+                <p class="truncate font-title text-title-md text-deep-plum" data-design-text-token="title-md">scholarship_notice.pdf</p>
+                <p class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">1.2 MB</p>
+              </div>
+            </div>
+            <button type="button" aria-label="Remove scholarship_notice.pdf" class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md text-on-surface-variant hover:bg-light-pink/40">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+            </button>
+          </li>
+
+          <li class="flex items-center justify-between gap-gutter-sm px-gutter-sm py-gutter-sm">
+            <div class="flex items-center gap-gutter-xs min-w-0">
+              <span class="material-symbols-outlined text-[18px] text-on-surface" aria-hidden="true">drag_indicator</span>
+              <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-sm bg-error/10 text-error">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">picture_as_pdf</span>
+              </span>
+              <div class="min-w-0">
+                <p class="truncate font-title text-title-md text-deep-plum" data-design-text-token="title-md">income_certificate.pdf</p>
+                <p class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">840 KB</p>
+              </div>
+            </div>
+            <button type="button" aria-label="Remove income_certificate.pdf" class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md text-on-surface-variant hover:bg-light-pink/40">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+            </button>
+          </li>
+        </ul>
+
+        <div class="flex items-center justify-end">
+          <button type="button" class="inline-flex w-full items-center justify-center gap-gutter-xs rounded-md bg-hot-pink px-gutter-lg py-gutter-sm text-deep-plum shadow-[0_2px_8px_rgba(239,81,144,0.22)]">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call_merge</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Merge files</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Footnote -->
+      <p class="font-body text-body-sm text-on-surface-variant text-center" data-design-text-token="body-sm">
+        Files are processed on the ClariDoc server and stored in your account.
+      </p>
+
+    </main>
+
+    <!-- Bottom Tab Bar on Mobile -->
+    <nav aria-label="Mobile bottom navigation" class="fixed bottom-0 inset-x-0 z-30 rounded-t-xl bg-light-pink pb-gutter-lg shadow-[0_-4px_20px_rgba(68,14,66,0.06)]">
+      <div class="grid h-[72px] grid-cols-5 items-center px-gutter-sm">
+        <a href="../clari_ai_mobile/code.html" class="flex h-full items-center justify-center">
+          <span class="flex h-14 w-16 flex-col items-center justify-center gap-gutter-xs rounded-lg opacity-70">
+            <span class="material-symbols-outlined text-[24px] text-deep-plum" aria-hidden="true">chat_bubble</span>
+            <span class="font-label text-[11px] leading-tight font-medium tracking-tight text-deep-plum whitespace-nowrap">Clari AI</span>
+          </span>
+        </a>
+
+        <a href="../home-mobile.html/code.html" class="flex h-full items-center justify-center">
+          <span class="flex h-14 w-16 flex-col items-center justify-center gap-gutter-xs rounded-lg opacity-70">
+            <span class="material-symbols-outlined text-[24px] text-deep-plum" aria-hidden="true">home</span>
+            <span class="font-label text-[11px] leading-tight font-medium tracking-tight text-deep-plum whitespace-nowrap">Home</span>
+          </span>
+        </a>
+
+        <a href="../my_documents_mobile/code.html" class="flex h-full items-center justify-center">
+          <span class="flex h-14 w-16 flex-col items-center justify-center gap-gutter-xs rounded-lg opacity-70">
+            <span class="material-symbols-outlined text-[24px] text-deep-plum" aria-hidden="true">folder</span>
+            <span class="font-label text-[11px] leading-tight font-medium tracking-tight text-deep-plum whitespace-nowrap">My Documents</span>
+          </span>
+        </a>
+
+        <a href="../deadlines_mobile/code.html" class="flex h-full items-center justify-center">
+          <span class="flex h-14 w-16 flex-col items-center justify-center gap-gutter-xs rounded-lg opacity-70">
+            <span class="material-symbols-outlined text-[24px] text-deep-plum" aria-hidden="true">event_available</span>
+            <span class="font-label text-[11px] leading-tight font-medium tracking-tight text-deep-plum whitespace-nowrap">Tasks</span>
+          </span>
+        </a>
+
+        <a href="../pdf_tools_mobile/code.html" aria-current="page" class="flex h-full items-center justify-center">
+          <span class="flex h-14 w-16 flex-col items-center justify-center gap-gutter-xs rounded-lg bg-surface">
+            <span class="material-symbols-outlined text-[24px] text-hot-pink" style="font-variation-settings: 'FILL'1;" aria-hidden="true">more_horiz</span>
+            <span class="font-label text-[11px] leading-tight font-medium tracking-tight text-deep-plum whitespace-nowrap">More</span>
+          </span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+
+</body></html>
