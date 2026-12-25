@@ -36,19 +36,19 @@ The existing file-based database was not accessible, and its files were not read
 
 ## Task 7: Frontend connection (no visual changes)
 
-- `stitch_claridoc_ai_design_system/js/api.js` - supports `window.CLARIDOC_API_BASE` with the localhost API fallback and keeps the existing cannot-reach-server message.
-- `stitch_claridoc_ai_design_system/js/auth.js` - uses the existing login error area, keeps the Google button and gives its requested notice. Existing password and terms checks and token-before-redirect behavior remain active.
-- `stitch_claridoc_ai_design_system/js/dashboard.js` - shows a visible message when dashboard requests fail, displays upload status beside the upload bar, supports button and drag/drop uploads, resets file input after selection, and fills `#user-name` with the first name.
-- `stitch_claridoc_ai_design_system/home.html/code.html` - adds the `user-name` and upload status IDs without changing styles.
-- `stitch_claridoc_ai_design_system/index.html/code.html` - sends landing actions to signup/login and opens the demo video in a dialog or displays `Video not found`.
+- `claridoc_ai_design_system/js/api.js` - supports `window.CLARIDOC_API_BASE` with the localhost API fallback and keeps the existing cannot-reach-server message.
+- `claridoc_ai_design_system/js/auth.js` - uses the existing login error area, keeps the Google button and gives its requested notice. Existing password and terms checks and token-before-redirect behavior remain active.
+- `claridoc_ai_design_system/js/dashboard.js` - shows a visible message when dashboard requests fail, displays upload status beside the upload bar, supports button and drag/drop uploads, resets file input after selection, and fills `#user-name` with the first name.
+- `claridoc_ai_design_system/home.html/code.html` - adds the `user-name` and upload status IDs without changing styles.
+- `claridoc_ai_design_system/index.html/code.html` - sends landing actions to signup/login and opens the demo video in a dialog or displays `Video not found`.
 - `TEST_REPORT.md` - records all user-reported browser checks as PASS, including logout redirect and offline dashboard error feedback.
 - Existing signup page fields already had all required IDs. Existing relative paths were checked against the files on disk and resolve correctly; no path rename or correction was needed.
 - No CSS, colors, layout, fonts, spacing, mobile pages, or Java files were changed.
 
 ## Task 8: Privacy and terms text
 
-- `stitch_claridoc_ai_design_system/privacy.html` - replaces the fragment with a complete privacy page describing account/document data, local storage defaults, Groq processing, deletion limits, session storage, and third-party page resources.
-- `stitch_claridoc_ai_design_system/terms.html` - expands the existing terms copy with AI-result limitations, account/document responsibilities, deletion behavior, and service availability.
+- `claridoc_ai_design_system/privacy.html` - replaces the fragment with a complete privacy page describing account/document data, local storage defaults, Groq processing, deletion limits, session storage, and third-party page resources.
+- `claridoc_ai_design_system/terms.html` - expands the existing terms copy with AI-result limitations, account/document responsibilities, deletion behavior, and service availability.
 - No visual styles or layout classes were changed on either page.
 
 ## Task 9: Documentation

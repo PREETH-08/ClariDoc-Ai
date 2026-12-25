@@ -1,11 +1,11 @@
-# ClariDoc AI
+﻿# ClariDoc AI
 
 ClariDoc AI is a Spring Boot document assistant with a static HTML/JavaScript frontend. Users can upload and organize documents, extract text, generate AI summaries and deadline tasks, chat about documents, translate text, suggest form values, compare documents, and use PDF tools.
 
 ## Project layout
 
 - `ClariDoc.Ai/` - Java 21 and Spring Boot backend.
-- `stitch_claridoc_ai_design_system/` - static frontend pages and shared scripts.
+- `claridoc_ai_design_system/` - static frontend pages and shared scripts.
 - `TEST_REPORT.md` - recorded manual checks and automated test results.
 - `CHANGES.md` - implementation notes by task.
 
@@ -27,7 +27,7 @@ For production, activate the `prod` profile and provide `DATABASE_URL`, `DATABAS
 
 ## Frontend
 
-Serve `stitch_claridoc_ai_design_system/` with a static HTTP server. Open `index.html/code.html` under that server. The frontend uses `http://localhost:8000/api` unless `window.CLARIDOC_API_BASE` is defined before `js/api.js` loads. The login token is held in browser session storage for authenticated requests.
+Serve `claridoc_ai_design_system/` with a static HTTP server. Open `index.html/code.html` under that server. The frontend uses `http://localhost:8000/api` unless `window.CLARIDOC_API_BASE` is defined before `js/api.js` loads. The login token is held in browser session storage for authenticated requests.
 
 ## API areas
 
@@ -41,7 +41,7 @@ Protected API calls use an `Authorization: Bearer ...` token. Keep tokens out of
 
 ## Privacy notes
 
-Account data, document files, extracted text, analysis, tasks, bookmarks, and chat history are stored by the configured deployment. AI operations send relevant document text to the configured Groq service. Form suggestions may also send profile fields and text from up to three other owned documents. Review the [Privacy Policy](stitch_claridoc_ai_design_system/privacy.html) and [Terms of Service](stitch_claridoc_ai_design_system/terms.html) before using the service with sensitive documents.
+Account data, document files, extracted text, analysis, tasks, bookmarks, and chat history are stored by the configured deployment. AI operations send relevant document text to the configured Groq service. Form suggestions may also send profile fields and text from up to three other owned documents. Review the [Privacy Policy](claridoc_ai_design_system/privacy.html) and [Terms of Service](claridoc_ai_design_system/terms.html) before using the service with sensitive documents.
 
 ## Tests
 
